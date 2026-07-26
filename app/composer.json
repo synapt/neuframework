@@ -1,6 +1,7 @@
 {
   "require": {
-    "php": ">=8.1",
+    "php": ">=8.4",
+    "monolog/monolog": "^3.10.0",
     "twig/twig": "^3.5.0",
     "twig/intl-extra": "^3.5.0",
     "twig/cache-extra": "^3.5.0",
@@ -8,21 +9,22 @@
     "symfony/twig-bridge": "^5.4.17",
     "symfony/cache": "^5.4.18",
     "vlucas/phpdotenv": "^5.5.0",
-    "phpmailer/phpmailer": "^6.7.1",
     "dflydev/dot-access-data": "^3.0.2",
+    "phpmailer/phpmailer": "^6.7.1",
     "ext-pcre": "*",
     "ext-pdo": "*",
     "ext-json": "*",
     "ext-ctype": "*",
     "ext-filter": "*",
-    "ext-hash": "*",
-    "ext-memcached": "*",
-    "ext-redis": "*"
+    "ext-hash": "*"
   },
   "require-dev": {
     "roave/security-advisories": "dev-latest"
   },
   "autoload": {
-    "files": ["autoloader.php"]
+    "psr-4": {
+      "NeuFW\\": "classes/neufw/",
+      "Project\\": "classes/project/"
+    }
   }
 }
